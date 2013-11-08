@@ -1,7 +1,8 @@
-# Welcome to NinjaStorms
 
-## What is that?
+Welcome to the NinjaStorms Operating System.
 
-## Why?!
+### What is that?
 
-## Related Work
+### Why?!
+
+### Related Work

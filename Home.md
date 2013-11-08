@@ -1,4 +1,4 @@
-Welcome to the ninjastorms wiki!
+Welcome to the NinjaStorms Operating System Wiki!
 
 ### What is that?
 

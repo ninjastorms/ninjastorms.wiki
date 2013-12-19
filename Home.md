@@ -22,8 +22,8 @@ You will find the references used on each page at the bottom of the page, like t
 2. [[Development Environment]]  
   2.1. Operating System  
   2.2. Toolchain  
-  2.4. Makefile Configuration  
-  2.3. Deployment  
+  2.3. Makefile Configuration and Targets  
+  2.4. Deployment  
 3. [[Boot Process]]
 4. [[Architecture]]
 

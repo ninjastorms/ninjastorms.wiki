@@ -12,3 +12,6 @@ This repository contains the source code of the entire EV3 stock software, inclu
 ***
 [[BotBench EV3 Tampering Blog|http://botbench.com/blog/category/robots/ev3/]]  
 This Blog contains some interesting things to be done with th EV3 hardware, including the Creation of a Serial Console cable for direct Communication with the device, as well as some other articles.
+***
+[[Building the GNU ARM Toolchain for Bare Metal|http://www.kunen.org/uC/gnu_tool.html]]  
+We followed this guide for the creation of out toolchain build script. You should read this!

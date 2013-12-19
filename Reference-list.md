@@ -7,5 +7,5 @@ The datasheet of the CPU - mainly useful for a top-level overview of the device 
 [[AM1808/1810 CPU Reference Manual|http://www.ti.com/lit/ug/spruh82a/spruh82a.pdf]]  
 More verbose Version of the above document - gives a more detailed view on the features and specific architecture of the device
 ***
-[[EV3 Stock Software Source Code|https://github.com/mindboards/ev3sources]]
+[[EV3 Stock Software Source Code|https://github.com/mindboards/ev3sources]]  
 This repository contains the source code of the entire EV3 stock software, including linux kernel, boot loader and Makefiles. There is even some Documentation.

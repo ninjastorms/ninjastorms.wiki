@@ -11,14 +11,14 @@ This wiki contains a lot of detail relevant for the continuous development of ev
 The Remainder of this wiki is a chronological developer diary, which describes the progress we made over time, where each section aims at thoroughly explaining choices we made and resources we used. Additionally, we try to sort the sections based on the architecture of ev3ninja.
 
 
-You will find the references used on each page at the bottom of the page, like this[1]
+You will find the references used on each page at the bottom of the page, like this[[[1]|http://www.google.com]]
 
 ### Table of Contents
 
-1. [[Preliminaries]]
-  1.1. Platform and Initial Resources
-  1.2. The Goal of ev3ninja
-  1.3. Current Project Status
+1. [[Preliminaries]]  
+  1.1. Platform and Initial Resources  
+  1.2. The Goal of ev3ninja  
+  1.3. Current Project Status  
 2. [[Development Environment]]
 3. [[Boot Process]]
 4. [[Architecture]]
@@ -27,4 +27,4 @@ You will find the references used on each page at the bottom of the page, like t
 
 ***
 
-[1] - This is a dummy reference footnote
+[1] - [[This is a dummy reference footnote|http://www.google.com]]

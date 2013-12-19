@@ -1,7 +1,27 @@
 Welcome to the NinjaStorms Operating System Wiki!
 
-### What is that?
+ev3ninja, or NinjaStorms, is an Open Source Operating System tailored specifically for the EV3 Mindstorms platform.
+ev3ninja was created during a Lecture on Embedded Operating Systems at the [[Hasso Plattner Institute Potsdam, Germany|http://hpi.uni-potsdam.de]].
 
-### Why are you doing that?
+The goal of this wiki is to provide the resources necessary for any continued work based on ev3ninja, even if we, the original authors of the projekt, are no longer available.
 
-### Related Stuff
+### How To Read This Wiki
+This wiki contains a lot of detail relevant for the continuous development of ev3ninja. If you are looking for a quick way to setup and run the OS, have a look at our [[Quick Start Guide]]. If you are looking for a list of useful resources we found during our research on the EV3 Platform, have a look at our [[Reference List]]. This page contains a complete listing of all websites and documents referenced in this wiki, as well as a short description on the information they contain.
+
+The Remainder of this wiki is a chronological developer diary, which describes the progress we made over time, where each section aims at thoroughly explaining choices we made and resources we used. Additionally, we try to sort the sections based on the architecture of ev3ninja.
+
+
+You will find the references used on each page at the bottom of the page, like this[1]
+
+### Table of Contents
+
+1. [[Preliminaries]]
+2. [[Development Environment]]
+3. [[Boot Process]]
+4. [[Architecture]]
+
+
+
+***
+
+[1] - This is a dummy reference footnote

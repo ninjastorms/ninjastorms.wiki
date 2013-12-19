@@ -1,3 +1,5 @@
+### Platform and Initial Resources
+
 The Mindstorms EV3 Platform is based on an AM1808 CPU[[[1]|http://www.ti.com/product/am1808]] by Texas Instruments, for which we managed to acquire the Datasheet[[[2]|http://www.ti.com/lit/ds/symlink/am1808.pdf]] and the Reference Manual[[[3]|http://www.ti.com/lit/ug/spruh82a/spruh82a.pdf]].
 
 Fortunately, LEGO has decided to make the stock software of the device open source[[[4]|https://github.com/mindboards/ev3sources]]. This repository unveils, among other things, that the devices are shipped running a modified version of the [[Angstrom Linux Distribution|http://www.angstrom-distribution.org/]], which is a slim linux designed for embedded systems, as well as a modified version of [[U-Boot|http://www.denx.de/wiki/U-Boot]].

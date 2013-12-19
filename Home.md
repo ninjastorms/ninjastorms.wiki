@@ -19,7 +19,11 @@ You will find the references used on each page at the bottom of the page, like t
   1.1. Platform and Initial Resources  
   1.2. The Goal of ev3ninja  
   1.3. Current Project Status  
-2. [[Development Environment]]
+2. [[Development Environment]]  
+  2.1. Operating System  
+  2.2. Toolchain  
+  2.4. Makefile Configuration  
+  2.3. Deployment  
 3. [[Boot Process]]
 4. [[Architecture]]
 

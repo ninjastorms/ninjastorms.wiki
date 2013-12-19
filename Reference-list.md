@@ -9,3 +9,6 @@ More verbose Version of the above document - gives a more detailed view on the f
 ***
 [[EV3 Stock Software Source Code|https://github.com/mindboards/ev3sources]]  
 This repository contains the source code of the entire EV3 stock software, including linux kernel, boot loader and Makefiles. There is even some Documentation.
+***
+[[BotBench EV3 Tampering Blog|http://botbench.com/blog/category/robots/ev3/]]  
+This Blog contains some interesting things to be done with th EV3 hardware, including the Creation of a Serial Console cable for direct Communication with the device, as well as some other articles.

@@ -6,7 +6,7 @@ Fortunately, LEGO has decided to make the stock software of the device open sour
 
 It should be noted here, that there have been successful attempts at porting a Debian Wheezy to EV3, including a part of the functionality provided by the LEGO specific application, like controlling the LEDs on the front of the device. The repositories related to this Project can be found here: [[https://github.com/mindboards/ev3dev]].
 
-A final reference that has been very useful for us was a Blog on BotBench[5].
+A final reference that has been very useful for us was a Blog on BotBench[[[5]|http://botbench.com/blog/category/robots/ev3/]].
 
 ### The Goal of ev3ninja
 

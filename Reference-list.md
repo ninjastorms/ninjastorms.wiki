@@ -18,3 +18,5 @@ We followed this guide for the creation of out toolchain build script. You shoul
 ***
 [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
 This guide explains how to create a serial console cable for communication with the ev3.
+***
+[[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]  

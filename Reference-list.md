@@ -15,3 +15,6 @@ This Blog contains some interesting things to be done with th EV3 hardware, incl
 ***
 [[Building the GNU ARM Toolchain for Bare Metal|http://www.kunen.org/uC/gnu_tool.html]]  
 We followed this guide for the creation of out toolchain build script. You should read this!
+***
+[[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
+This guide explains how to create a serial console cable for communication with the ev3.

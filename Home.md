@@ -25,7 +25,8 @@ You will find the references used on each page at the bottom of the page, like t
   2.3. Makefile Configuration and Targets  
   2.4. Deployment  
 3. [[Bootstrapping ev3ninja]]  
-  3.1. 
+  3.1. Capture Serial Console Output  
+  3.2. 
 4. [[Architecture]]
 
 

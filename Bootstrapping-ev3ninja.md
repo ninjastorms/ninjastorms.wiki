@@ -1,7 +1,33 @@
-
 This section is mainly a description of the process how we bootstrapped the initial simple versions of ev3ninja, which was only able to print a string to the serial console, but which eventually allowed us to implement more complex functionality on the Bare Metal.
 
 This section also includes information on the communication methods we used to inspect the boot process of the EV3, which may be useful to future work on the project.
 
 ### Capture Serial Console Output
+The first thing we needed to do, in order to work with the ev3 on a lower level, was establish a means of communication. During our research, we found out that the device provides a serial console interface via the first sensor port. We also found a guide on how to construct an adapter cable to translate the UART data to USB[[[1]|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]].
 
+The main idea here is to get a premade UART to USB converter, with 3V logic[[[2]|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]] and an EV3/NXT cable. You need to strip off one end of the NXT cable, and connect the following pins:
+
+3rd (red)    -> ground  
+5th (yellow) -> Rx  
+6th (blue)   -> Tx
+
+After connecting the adapter to the 1st sensor port of your EV3 and the USB port of your PC, there should be a new device available, something similar to /dev/ttyUSB0. Configure the device for 115200 baud, 8 databits, 1 stopbit, no parity (115200 8N1) and you can read and write to it. We use putty, but stty and cat should work as well.
+
+If your setup works, you should see output similar to this:
+
+```
+EV3 initialization passed!
+Booting EV3 EEprom Boot Loader
+
+        EEprom Version:   0.60
+        EV3 Flashtype:    N25Q128A13B
+
+EV3 Booting system
+[...]
+```
+
+### Booting with U-Boot
+
+***
+[1] - [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
+[2] - [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]

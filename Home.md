@@ -17,13 +17,13 @@ You will find the references used on each page at the bottom of the page, like t
 
 1. [[Preliminaries]]  
   1.1. [[Platform and Initial Resources|Preliminaries#platform-and-initial-resources]]  
-  1.2. The Goal of ev3ninja  
-  1.3. Current Project Status  
+  1.2. [[The Goal of ev3ninja|Preliminaries#the-goal-of-ev3ninja]]  
+  1.3. [[Current Project Status|Preliminaries#current-project-status]]  
 2. [[Development Environment]]  
-  2.1. Operating System  
-  2.2. Toolchain  
-  2.3. Makefile Configuration and Targets  
-  2.4. Deployment  
+  2.1. [[Operating System|Development Environment#operating-system]]  
+  2.2. [[Toolchain|  
+  2.3. [[Makefile Configuration and Targets|  
+  2.4. [[Deployment|  
 3. [[Bootstrapping ev3ninja]]  
   3.1. Capture Serial Console Output  
   3.2. Booting with U-Boot  

@@ -16,7 +16,7 @@ You will find the references used on each page at the bottom of the page, like t
 ### Table of Contents
 
 1. [[Preliminaries]]  
-  1.1. Platform and Initial Resources  
+  1.1. [[Platform and Initial Resources|Preliminaries#platform-and-initial-resources]]  
   1.2. The Goal of ev3ninja  
   1.3. Current Project Status  
 2. [[Development Environment]]  

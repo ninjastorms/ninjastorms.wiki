@@ -21,12 +21,12 @@ You will find the references used on each page at the bottom of the page, like t
   1.3. [[Current Project Status|Preliminaries#current-project-status]]  
 2. [[Development Environment]]  
   2.1. [[Operating System|Development Environment#operating-system]]  
-  2.2. [[Toolchain|  
-  2.3. [[Makefile Configuration and Targets|  
-  2.4. [[Deployment|  
+  2.2. [[Toolchain|Development Environment#toolchain]]  
+  2.3. [[Makefile Configuration and Targets|Development Environment#makefile-configuration-and-targets]]  
+  2.4. [[Deployment|Development Environment#deployment]]  
 3. [[Bootstrapping ev3ninja]]  
-  3.1. Capture Serial Console Output  
-  3.2. Booting with U-Boot  
+  3.1. [[Capture Serial Console Output|Bootstrapping ev3ninja#capture-serial-console-output]]  
+  3.2. [[Booting with U-Boot|Bootstrapping ev3ninja#booting-with-u-boot]]  
   3.3. 
 4. [[Architecture]]
 

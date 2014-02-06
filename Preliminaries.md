@@ -10,7 +10,7 @@ A final reference that has been very useful for us was a Blog on BotBench[[[5]|h
 
 ### The Goal of ev3ninja
 
-Ninja leave no footprints. What we originally wanted to achieve with ev3ninja was to create a lean real-time operating system for the ev3 hardware, capable of controlling the devices hardware and periphery. That is, being able to control the Device, and be able to do simple jobs and execute real-time applications, while being as small as possible.
+Ninja leave no footprints. What we originally wanted to achieve with ev3ninja was to create a lean real-time operating system for the ev3 hardware, capable of controlling the devices hardware and periphery. That is, being able to control the Device, and be able to do simple jobs and execute real-time applications, while being as small as possible, and leaving the original firmware intact.
 
 ### Current Project Status
 

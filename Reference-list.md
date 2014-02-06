@@ -21,5 +21,5 @@ This guide explains how to create a serial console cable for communication with 
 ***
 [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]  
 ***
-[[U-Boot Boot Loader|http://www.denx.de/wiki/U-Boot]]
+[[U-Boot Boot Loader|http://www.denx.de/wiki/U-Boot]]  
 This is the homepage of the boot-loader used by the ev3 stock image, and also by ev3ninja.

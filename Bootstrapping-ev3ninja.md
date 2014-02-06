@@ -44,8 +44,16 @@ else:
 We could easily utilize this behaviour to boot arbitrary code on the platform by providing a `boot.scr` file on the SD Card, responsible for loading our operating system binary into ram, and jumping to the first instruction. The details on the `boot.scr` file are covered in the [[Boot Process]] Section.
 
 ### The first "Hello World"
+The open source repository of the Lego stock image includes a modified version of the U-Boot bootloader, which contains the board information required to build a working U-Boot for the platform. At this point, there are three very important factors, which allowed us to quickly and easily set up a simple hello world application on the Brick
 
+Firstly, extracting the modified U-Boot sources was as easy as running `cp -r` in the ev3sources top level directory, and resulted in an intact source tree independent from the ev3sources code. Secondly, the configuration and build commands were easily extractable from the top-level Makefile of the ev3sources repository:
+```
+make CROSS_COMPILE=<toolchain-prefix> da850_omapl138_evm_config
+make CROSS_COMPILE=<toolchain-prefix> all
+```
+And thirdly, U-Boot comes with a simple, yet powerful standalone hello-world application example integrated in its sources, which can be built alongside the actual U-Boot sources. 
 
+It took some time and effort to extract the minimal subset of functionality necessary for a working hello world from this standalone example, which did not require the full U-Boot source tree to build, but after some time of non-recallable fiddling we had a working [[Boot Process]] and a simple hello world application on the Brick.
 
 ***
 [1] - [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  

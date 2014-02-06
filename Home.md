@@ -1,6 +1,6 @@
 Welcome to the NinjaStorms Operating System Wiki!
 
-ev3ninja, or NinjaStorms, is an Open Source Operating System tailored specifically for the EV3 Mindstorms platform.
+ev3ninja, or NinjaStorms, is an Open Source Operating System tailored specifically for the Lego EV3 Mindstorms platform.
 ev3ninja was created during a [[Lecture on Embedded Operating Systems|http://www.dcl.hpi.uni-potsdam.de/teaching/EmbeddedOS/]] at the [[Hasso Plattner Institute Potsdam, Germany|http://hpi.uni-potsdam.de]].
 
 The goal of this wiki is to provide the resources necessary for any continued work based on ev3ninja, even if we, the original authors of the projekt, are no longer available.

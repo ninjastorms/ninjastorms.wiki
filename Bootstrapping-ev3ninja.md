@@ -27,7 +27,20 @@ EV3 Booting system
 ```
 
 ### Booting with U-Boot
+The boot process of the stock image goes through a series of phases, that eventually leads to the loading of the linux kernel and the operating system initialization. The boot loader used for this is U-Boot[[[3]|http://www.denx.de/wiki/U-Boot]]. Beyond providing useful output throughout the boot process, U-Boot also provides an interactive console, by hitting the `l` key early in the process.
 
+This interactive console allowed us to examine the initial configuration of the boot loader, and revealed that is has been configured for the following boot priorities:
+
+```
+if (there is an SD Card inserted):
+  if (there is an boot.scr file):
+    try to boot the boot.scr file
+  else:
+    try to boot a linux kernel from the SD Card
+else:
+  try to boot linux kernel from flash
+```
 ***
 [1] - [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
 [2] - [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]
+[3] - [[U-Boot Boot Loader|http://www.denx.de/wiki/U-Boot]]

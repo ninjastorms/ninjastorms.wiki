@@ -55,7 +55,9 @@ And thirdly, U-Boot comes with a simple, yet powerful standalone hello-world app
 
 It took some time and effort to extract the minimal subset of functionality necessary for a working hello world from this standalone example, which did not require the full U-Boot source tree to build, but after some time of non-recallable fiddling we had a working [[Boot Process]] and a simple hello world application on the Brick.
 
+We have planned to improve the documentation here, by reinventing the process we went through to create the initial hello world, but due to lack of time, this has not happened yet. If you have specific questions regarding this, please do not hesitate to ask!
+
 ***
 [1] - [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
-[2] - [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]
+[2] - [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]  
 [3] - [[U-Boot Boot Loader|http://www.denx.de/wiki/U-Boot]]

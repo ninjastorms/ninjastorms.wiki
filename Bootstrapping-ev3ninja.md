@@ -40,6 +40,13 @@ if (there is an SD Card inserted):
 else:
   try to boot linux kernel from flash
 ```
+
+We could easily utilize this behaviour to boot arbitrary code on the platform by providing a `boot.scr` file on the SD Card, responsible for loading our operating system binary into ram, and jumping to the first instruction. The details on the `boot.scr` file are covered in the [[Boot Process]] Section.
+
+### The first "Hello World"
+
+
+
 ***
 [1] - [[Creating a serial console cable|http://botbench.com/blog/2013/08/15/ev3-creating-console-cable/]]  
 [2] - [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]

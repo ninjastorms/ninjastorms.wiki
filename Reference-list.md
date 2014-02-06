@@ -20,3 +20,6 @@ We followed this guide for the creation of out toolchain build script. You shoul
 This guide explains how to create a serial console cable for communication with the ev3.
 ***
 [[The UART converter we used|http://www.amazon.de/gp/product/B00AVRIDB0/ref=oh_details_o00_s00_i00?ie=UTF8&psc=1]]  
+***
+[[U-Boot Boot Loader|http://www.denx.de/wiki/U-Boot]]
+This is the homepage of the boot-loader used by the ev3 stock image, and also by ev3ninja.

@@ -1,0 +1,1 @@
+[[resources/ev3ninja_architecture.png]]

@@ -14,7 +14,9 @@ Ninja leave no footprints. What we originally wanted to achieve with ev3ninja wa
 
 ### Current Project Status
 
-ev3ninja in its current form is capable of booting, and controlling the LEDs and Buttons on the front of the device. There is no real interactivity yet, as you would expect it from a modern operating system. Instead, you have to compile and deploy your application together with the operating system code each time you change your application.
+ev3ninja in its current form is capable of booting, and controlling the LEDs and Buttons on the front of the device, as well as a subset of the available sensors and actuators provided by Lego. There is no real interactivity yet, as you would expect it from a modern operating system. Instead, you have to compile and deploy your application together with the operating system code each time you change your application.
+
+An example application of our operating system can be seen in this youtube video, where we set up a PID controller on a simple segway construction using ev3ninja: [[http://www.youtube.com/watch?v=-t5TSZjHqMg]]
 
 ***
 

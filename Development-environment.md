@@ -1,4 +1,3 @@
-
 ### Operating System
 During the setup of the ev3ninja project, we decided that for simplicity's sake we require that the development environment for work on the project shall be hosted on linux. This allows us to rely on the cross compile capabilities of gcc, and to unify our build and deployment process using Makefiles. It may be possible to set the Development Environment up on a Windows or MacOSX Box as well, but we have not looked into that. If you manage to do it, and have suggestions for improvements on the deployment process that would enable deployment and development on other operating systems as well, while not sacrificing the simplicity of the build process or adding too much redundancy, please send a pull request and we will review your changes. 
 
@@ -24,7 +23,7 @@ The variables in question are:
 * **PREFIX** - allows to switch between toolchains (default: arm-none-eabi-)
 * **SDDEV** - the device for the first partition of your deployment SD Card (see Deployment below)
 * **SDMNT** - an arbitrary mount point. will be created if it does not exist
-* **LOADADDR** and **ENTRYADDR** - feel free to play around with these.
+* **LOADADDR** - the memory adress ev3ninja will be loaded to. (change at your own risk)
 
 There are some useful targets defined in the top level makefile, including
 

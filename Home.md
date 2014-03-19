@@ -29,6 +29,7 @@ You will find the references used on each page at the bottom of the page, like t
   3.2. [[Booting with U-Boot|Bootstrapping ev3ninja#booting-with-u-boot]]  
   3.3. [[The first "Hello World"|Bootstrapping ev3ninja#the-first-hello-world]]
 4. [[Architecture]]
+5. [[Experiment]]
 
 
 
